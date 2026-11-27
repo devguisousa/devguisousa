@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Dev correndo e desviando de bugs</title>
+  <desc id="d">Cenário noturno em que um dev de cabelo preto e óculos corre sem parar e pula bugs vermelhos que vêm em sua direção.</desc>
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#3b0f7a"/>
+    </linearGradient>
+    <clipPath id="moldura"><rect width="900" height="200" rx="16"/></clipPath>
+  </defs>
+  <style>
+    text { shape-rendering: auto; font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+
+    .estrela { animation: brilha 3s ease-in-out infinite; }
+    @keyframes brilha { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+
+    .palavra { fill: #93c5fd; opacity: .3; font-size: 14px; animation: passa 40s linear infinite; }
+    @keyframes passa { from { transform: translateX(980px); } to { transform: translateX(-220px); } }
+
+    .montanhas { animation: desliza 30s linear infinite; }
+    @keyframes desliza { from { transform: translateX(0); } to { transform: translateX(-900px); } }
+
+    .faixa { animation: faixa .24s linear infinite; }
+    @keyframes faixa { to { stroke-dashoffset: -40; } }
+
+    /* O bug cruza a tela em 6s. O pulo do dev é sincronizado com isso. */
+    .bug  { animation: bug 6s linear infinite; }
+    @keyframes bug { from { transform: translateX(960px); } to { transform: translateX(-80px); } }
+    .pernas-bug { animation: remexe .3s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    @keyframes remexe { from { transform: scaleY(1); } to { transform: scaleY(.8); } }
+
+    .pulo {
+      animation: pulo 6s infinite;
+    }
+    @keyframes pulo {
+      0%,70%  { transform: translateY(0);     animation-timing-function: ease-out; }
+      75%     { transform: translateY(-52px); animation-timing-function: ease-in-out; }
+      78%     { transform: translateY(-60px); animation-timing-function: ease-in-out; }
+      81%     { transform: translateY(-52px); animation-timing-function: ease-in; }
+      86%,100%{ transform: translateY(0); }
+    }
+    /* Pernas e bracos balancam em oposicao; o corpo sobe e desce de leve */
+    .corre { animation: balanca .32s ease-in-out infinite alternate; }
+    @keyframes balanca { from { transform: translateY(0); } to { transform: translateY(-3px); } }
+    .perna, .braco { transform-box: fill-box; transform-origin: 50% 0; animation: oscila .64s ease-in-out infinite; }
+    .perna.b, .braco.a { animation-delay: -.32s; }
+    @keyframes oscila { 0%,100% { transform: rotate(-35deg); } 50% { transform: rotate(35deg); } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g clip-path="url(#moldura)">
+    <rect width="900" height="200" fill="url(#ceu)"/>
+
+    <!-- estrelas -->
+    <g fill="#fff">
+      <circle class="estrela" cx="60"  cy="30" r="1.5" style="animation-delay:0s"/>
+      <circle class="estrela" cx="140" cy="62" r="1.2" style="animation-delay:.6s"/>
+      <circle class="estrela" cx="230" cy="24" r="1.6" style="animation-delay:1.1s"/>
+      <circle class="estrela" cx="330" cy="50" r="1.2" style="animation-delay:1.7s"/>
+      <circle class="estrela" cx="420" cy="20" r="1.5" style="animation-delay:.3s"/>
+      <circle class="estrela" cx="520" cy="58" r="1.3" style="animation-delay:2.2s"/>
+      <circle class="estrela" cx="610" cy="28" r="1.6" style="animation-delay:.9s"/>
+      <circle class="estrela" cx="700" cy="66" r="1.2" style="animation-delay:1.4s"/>
+      <circle class="estrela" cx="780" cy="22" r="1.5" style="animation-delay:2.6s"/>
+      <circle class="estrela" cx="860" cy="54" r="1.3" style="animation-delay:.2s"/>
+    </g>
+
+    <!-- lua -->
+    <circle cx="800" cy="46" r="20" fill="#f0f6fc" opacity=".9"/>
+    <circle cx="809" cy="40" r="18" fill="#0d1117"/>
+
+    <!-- tecnologias passando no céu -->
+    <text class="palavra" y="38"  style="animation-duration:38s;animation-delay:-4s">Java</text>
+    <text class="palavra" y="70"  style="animation-duration:46s;animation-delay:-20s">Spring Boot</text>
+    <text class="palavra" y="52"  style="animation-duration:42s;animation-delay:-30s">TypeScript</text>
+    <text class="palavra" y="92"  style="animation-duration:50s;animation-delay:-12s">Kafka</text>
+    <text class="palavra" y="108" style="animation-duration:36s;animation-delay:-26s">Docker</text>
+    <text class="palavra" y="82"  style="animation-duration:44s;animation-delay:-36s">PostgreSQL</text>
+
+    <!-- montanhas (duas telhas iguais para o loop emendar) -->
+    <g class="montanhas" fill="#1e1b4b" opacity=".85">
+      <polygon points="0,160 60,120 120,150 200,100 280,148 360,115 440,150 520,95 600,145 680,118 760,150 840,110 900,160 900,200 0,200"/>
+      <polygon transform="translate(900 0)" points="0,160 60,120 120,150 200,100 280,148 360,115 440,150 520,95 600,145 680,118 760,150 840,110 900,160 900,200 0,200"/>
+    </g>
+
+    <!-- chão -->
+    <rect y="172" width="900" height="28" fill="#0f0a2e"/>
+    <line x1="0" y1="172" x2="900" y2="172" stroke="#8b5cf6" stroke-width="2"/>
+    <line class="faixa" x1="0" y1="186" x2="900" y2="186" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="24 16" opacity=".5"/>
+
+    <text x="20" y="24" font-size="12" fill="#8b949e">$ dev --corre --desvia-de-bugs</text>
+
+    <!-- bug (obstáculo) -->
+    <g transform="translate(0 172)">
+      <g class="bug">
+        <g class="pernas-bug" stroke="#ffa198" stroke-width="2" stroke-linecap="round">
+          <line x1="-12" y1="-6" x2="-18" y2="0"/><line x1="-4" y1="-4" x2="-6" y2="1"/>
+          <line x1="4" y1="-4" x2="6" y2="1"/><line x1="12" y1="-6" x2="18" y2="0"/>
+        </g>
+        <ellipse cx="0" cy="-12" rx="15" ry="11" fill="#f85149"/>
+        <line x1="0" y1="-23" x2="0" y2="-1" stroke="#a40e26" stroke-width="2"/>
+        <circle cx="-5" cy="-16" r="2.4" fill="#fff"/><circle cx="5" cy="-16" r="2.4" fill="#fff"/>
+        <circle cx="-5" cy="-16" r="1" fill="#0d1117"/><circle cx="5" cy="-16" r="1" fill="#0d1117"/>
+        <text y="-30" font-size="10" fill="#ffa198" text-anchor="middle">bug</text>
+      </g>
+    </g>
+
+    <!-- Dev correndo (vetor) -->
+    <g transform="translate(150 172)">
+      <g class="pulo" style="filter: drop-shadow(0 0 3px #a78bfa)">
+        <g class="corre">
+          <!-- braco de tras -->
+          <g class="braco a"><rect x="-3" y="-41" width="7" height="19" rx="3.5" fill="#e9b693"/></g>
+          <!-- pernas com tenis -->
+          <g class="perna a"><rect x="-9" y="-22" width="8" height="21" rx="4" fill="#2d333b"/><rect x="-7" y="-4" width="14" height="5" rx="2.5" fill="#e6edf3"/></g>
+          <g class="perna b"><rect x="1" y="-22" width="8" height="21" rx="4" fill="#2d333b"/><rect x="3" y="-4" width="14" height="5" rx="2.5" fill="#e6edf3"/></g>
+          <!-- camiseta preta -->
+          <rect x="-12" y="-44" width="24" height="26" rx="9" fill="#20252b"/>
+          <!-- braco da frente -->
+          <g class="braco b"><rect x="-4" y="-41" width="8" height="19" rx="4" fill="#e9b693"/><rect x="-5" y="-43" width="10" height="8" rx="4" fill="#20252b"/></g>
+          <!-- pescoco e cabeca -->
+          <rect x="-3" y="-50" width="8" height="8" rx="3" fill="#e2ac85"/>
+          <circle cx="1" cy="-57" r="12" fill="#f2c3a0"/>
+          <!-- cabelo preto liso, franja baguncada -->
+          <path d="M-12 -52 Q-14 -71 1 -71 Q15 -71 14 -60 L12 -62 L11 -57 L8 -62 L6 -58 L4 -63 L1 -60 L-1 -64 L-5 -59 L-8 -50 L-12 -47 Z" fill="#1b1b24"/>
+          <path d="M-8 -66 Q-1 -70 7 -68" fill="none" stroke="#5a5a7c" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M-9 -60 L-10 -52 M-5 -64 L-7 -57" stroke="#0b0b10" stroke-width="1" stroke-linecap="round"/>
+          <!-- oculos -->
+          <rect x="3" y="-60" width="11" height="9" rx="3" fill="#e8f4ff" fill-opacity=".5" stroke="#0e0e13" stroke-width="2"/>
+          <path d="M3 -56 L-3 -57" stroke="#0e0e13" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="10" cy="-55.5" r="1.8" fill="#1b1b1b"/>
+          <path d="M6 -48 q3 1 6 0" fill="none" stroke="#8a4a42" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
