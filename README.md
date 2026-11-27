@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f5132,100:2ea043&height=180&section=header&text=Guilherme%20Sousa&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Desenvolvedor%20Back%20End%20em%20forma%C3%A7%C3%A3o&descSize=16&descAlignY=55&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Buscando-Estagio_ou_Junior-2ea043?style=for-the-badge" />
+  <img src="https://badgen.net/badge/Buscando/Estagio%20ou%20Junior/green" />
 </p>
 
 Estudante de Análise e Desenvolvimento de Sistemas (Uninassau), em Caruaru-PE.
