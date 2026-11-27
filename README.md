@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f5132,100:2ea043&height=180&section=header&text=Guilherme%20Sousa&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Desenvolvedor%20Back%20End%20em%20forma%C3%A7%C3%A3o&descSize=16&descAlignY=55&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=39D353&center=true&vCenter=true&width=560&lines=%3E+Java+%2B+Spring+Boot;%3E+TypeScript+%2B+Express+%2B+Prisma;%3E+PostgreSQL+%7C+MongoDB+%7C+Docker;%3E+Estudando+Kafka+%7C+RabbitMQ+%7C+Nginx" alt="Texto digitando" />
+  <img src="https://img.shields.io/badge/Buscando-Estagio_ou_Junior-2ea043?style=for-the-badge" />
 </p>
 
 <p align="center">
