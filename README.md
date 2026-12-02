@@ -61,10 +61,8 @@ Estou me formando como **desenvolvedor back end**, com foco em **Java e Spring B
 
 ## 📊 Atividade no GitHub
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=devguisousa&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=60a5fa&text_color=c9d1d9&locale=pt-br" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devguisousa&layout=donut&langs_count=8&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&locale=pt-br&card_width=340" />
-</p>
+![Stats do GitHub](./profile/stats.svg)
+![Linguagens mais usadas](./profile/top-langs.svg)
 
 <!--
   A cobrinha só aparece depois que o workflow .github/workflows/snake.yml rodar uma vez
