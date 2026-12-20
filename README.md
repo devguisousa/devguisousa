@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://badgen.net/badge/Buscando/Estagio%20ou%20Junior/7c3aed" />
+  <img src="https://badgen.net/badge/Buscando/Estagio%20ou%20Junior/22c55e" />
 </p>
 
 <p align="center">
