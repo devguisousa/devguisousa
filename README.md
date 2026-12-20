@@ -37,7 +37,7 @@ Antes de entrar na área, fui **Jovem Aprendiz na UPA 24H de Caruaru** (2024–2
 - 📚 Estudando agora: mensageria (RabbitMQ), IA e automação e DevOps
 
 <p align="center">
-  <img src="assets/cenario.svg" width="100%" alt="Dev de óculos correndo e pulando bugs num cenário noturno" />
+  <img src="assets/pipeline-matrix.svg" width="100%" alt="Chuva de código em pixel art com um pacote passando pelas etapas commit, build, teste e deploy de uma pipeline" />
 </p>
 
 ## 🛠️ Tecnologias
