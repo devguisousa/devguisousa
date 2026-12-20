@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:5b21b6,100:2563eb&height=180&section=header&text=Guilherme%20Sousa&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Desenvolvedor%20Back%20End%20em%20forma%C3%A7%C3%A3o&descSize=16&descAlignY=55&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:166534,100:22c55e&height=180&section=header&text=Guilherme%20Sousa&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Desenvolvedor%20Back%20End%20em%20forma%C3%A7%C3%A3o&descSize=16&descAlignY=55&animation=fadeIn" width="100%" />
 
 <p align="center">
   <a href="https://github.com/devguisousa">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&height=40&lines=Dev+Back+End+em+forma%C3%A7%C3%A3o;Java+%2B+Spring+Boot;TypeScript+%2B+Express+%2B+Prisma;Buscando+est%C3%A1gio+ou+vaga+j%C3%BAnior" alt="Frases animadas: Dev Back End em formação, Java + Spring Boot, TypeScript + Express + Prisma, buscando estágio ou vaga júnior" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=22C55E&center=true&vCenter=true&width=640&height=40&lines=Dev+Back+End+em+forma%C3%A7%C3%A3o;Java+%2B+Spring+Boot;TypeScript+%2B+Express+%2B+Prisma;Buscando+est%C3%A1gio+ou+vaga+j%C3%BAnior" alt="Frases animadas: Dev Back End em formação, Java + Spring Boot, TypeScript + Express + Prisma, buscando estágio ou vaga júnior" />
   </a>
 </p>
 
@@ -88,4 +88,4 @@ Estou me formando como **desenvolvedor back end**, com foco em **Java e Spring B
   <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:5b21b6,100:0d1117&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:166534,100:0d1117&height=100&section=footer" width="100%" />

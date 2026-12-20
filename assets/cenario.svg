@@ -4,7 +4,7 @@
   <defs>
     <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#3b0f7a"/>
+      <stop offset="1" stop-color="#064e3b"/>
     </linearGradient>
     <clipPath id="moldura"><rect width="900" height="200" rx="16"/></clipPath>
   </defs>
@@ -14,7 +14,7 @@
     .estrela { animation: brilha 3s ease-in-out infinite; }
     @keyframes brilha { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
 
-    .palavra { fill: #93c5fd; opacity: .3; font-size: 14px; animation: passa 40s linear infinite; }
+    .palavra { fill: #86efac; opacity: .3; font-size: 14px; animation: passa 40s linear infinite; }
     @keyframes passa { from { transform: translateX(980px); } to { transform: translateX(-220px); } }
 
     .montanhas { animation: desliza 30s linear infinite; }
@@ -79,15 +79,15 @@
     <text class="palavra" y="82"  style="animation-duration:44s;animation-delay:-36s">PostgreSQL</text>
 
     <!-- montanhas (duas telhas iguais para o loop emendar) -->
-    <g class="montanhas" fill="#1e1b4b" opacity=".85">
+    <g class="montanhas" fill="#0b3d2e" opacity=".85">
       <polygon points="0,160 60,120 120,150 200,100 280,148 360,115 440,150 520,95 600,145 680,118 760,150 840,110 900,160 900,200 0,200"/>
       <polygon transform="translate(900 0)" points="0,160 60,120 120,150 200,100 280,148 360,115 440,150 520,95 600,145 680,118 760,150 840,110 900,160 900,200 0,200"/>
     </g>
 
     <!-- chão -->
-    <rect y="172" width="900" height="28" fill="#0f0a2e"/>
-    <line x1="0" y1="172" x2="900" y2="172" stroke="#8b5cf6" stroke-width="2"/>
-    <line class="faixa" x1="0" y1="186" x2="900" y2="186" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="24 16" opacity=".5"/>
+    <rect y="172" width="900" height="28" fill="#03120c"/>
+    <line x1="0" y1="172" x2="900" y2="172" stroke="#22c55e" stroke-width="2"/>
+    <line class="faixa" x1="0" y1="186" x2="900" y2="186" stroke="#22c55e" stroke-width="2" stroke-dasharray="24 16" opacity=".5"/>
 
     <text x="20" y="24" font-size="12" fill="#8b949e">$ dev --corre --desvia-de-bugs</text>
 
@@ -108,7 +108,7 @@
 
     <!-- Dev correndo (vetor) -->
     <g transform="translate(150 172)">
-      <g class="pulo" style="filter: drop-shadow(0 0 3px #a78bfa)">
+      <g class="pulo" style="filter: drop-shadow(0 0 3px #4ade80)">
         <g class="corre">
           <!-- braco de tras -->
           <g class="braco a"><rect x="-3" y="-41" width="7" height="19" rx="3.5" fill="#e9b693"/></g>
@@ -124,7 +124,7 @@
           <circle cx="1" cy="-57" r="12" fill="#f2c3a0"/>
           <!-- cabelo preto liso, franja baguncada -->
           <path d="M-12 -52 Q-14 -71 1 -71 Q15 -71 14 -60 L12 -62 L11 -57 L8 -62 L6 -58 L4 -63 L1 -60 L-1 -64 L-5 -59 L-8 -50 L-12 -47 Z" fill="#1b1b24"/>
-          <path d="M-8 -66 Q-1 -70 7 -68" fill="none" stroke="#5a5a7c" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M-8 -66 Q-1 -70 7 -68" fill="none" stroke="#3f6b57" stroke-width="1.6" stroke-linecap="round"/>
           <path d="M-9 -60 L-10 -52 M-5 -64 L-7 -57" stroke="#0b0b10" stroke-width="1" stroke-linecap="round"/>
           <!-- oculos -->
           <rect x="3" y="-60" width="11" height="9" rx="3" fill="#e8f4ff" fill-opacity=".5" stroke="#0e0e13" stroke-width="2"/>
