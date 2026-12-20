@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/dev-codando.gif" width="480" alt="Dev em pixel art de cabelo preto liso, óculos e camiseta preta com corrente, digitando código no computador" />
+  <img src="assets/dev-codando.gif" width="480" alt="Dev em pixel art de cabelo preto cacheado, óculos e moletom preto, digitando código no notebook num quarto com luzes verdes" />
 </p>
 
 Estudante de Análise e Desenvolvimento de Sistemas (Uninassau), em Caruaru-PE.
